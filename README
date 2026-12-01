@@ -1,0 +1,27 @@
+
+# SignBridge AI 🤟
+
+## About the Project
+SignBridge AI is an AI-based sign language recognition system. It helps people with hearing and speech disabilities communicate with others.
+
+## Features
+- Hand gesture detection using webcam.
+- Real-time hand tracking.
+- Sign language recognition.
+- Converts gestures into readable text.
+- Easy-to-use interface.
+
+## Technologies Used
+- Python
+- OpenCV
+- MediaPipe
+- Artificial Intelligence
+
+## Installation
+Install the required libraries:
+
+pip install -r requirements.txt
+
+## Run the Project
+
+python App.py
